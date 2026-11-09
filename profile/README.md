@@ -4,7 +4,7 @@
 
 Korra Academy is an online learning campus at **[korra.academy](https://korra.academy/)**. We combine live 1-to-1 tutoring, small group sessions and a self-paced library covering coding, AI skills, cyber security, exam preparation and professional certifications.
 
-🆕 **This week:** two new vibe coding prompts — a *Pomodoro study timer* (Web Audio beep, tab-title countdown, rounds saved in localStorage) and a *pixel art editor* that exports a PNG from a canvas → [vibe-coding-starter-prompts](https://github.com/korra-academy/vibe-coding-starter-prompts). New repo this month: [homelab-starter-guide](https://github.com/korra-academy/homelab-starter-guide) — first homelab on an old laptop, plus an offline subnet calculator.
+🆕 **This week:** unplugged activity 13 — *the flipped-card magic trick*: a 5×5 card grid with a secret extra row and column that lets you spot any single flipped card instantly; teaches parity bits and how computers detect errors → [coding-for-kids-activities](https://github.com/korra-academy/coding-for-kids-activities)
 
 ## The 8 Doors
 

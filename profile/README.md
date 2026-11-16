@@ -4,7 +4,7 @@
 
 Korra Academy is an online learning campus at **[korra.academy](https://korra.academy/)**. We combine live 1-to-1 tutoring, small group sessions and a self-paced library covering coding, AI skills, cyber security, exam preparation and professional certifications.
 
-🆕 **This week:** unplugged activity 13 — *the flipped-card magic trick*: a 5×5 card grid with a secret extra row and column that lets you spot any single flipped card instantly; teaches parity bits and how computers detect errors → [coding-for-kids-activities](https://github.com/korra-academy/coding-for-kids-activities)
+🆕 **This week:** new FAQ entry — *what to do the day before a GCSE exam*: light retrieval only, no new content, pack the bag, sleep over cramming, keep the next exam's subject warm → [gcse-revision-timetable](https://github.com/korra-academy/gcse-revision-timetable)
 
 ## The 8 Doors
 

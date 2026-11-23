@@ -4,7 +4,7 @@
 
 Korra Academy is an online learning campus at **[korra.academy](https://korra.academy/)**. We combine live 1-to-1 tutoring, small group sessions and a self-paced library covering coding, AI skills, cyber security, exam preparation and professional certifications.
 
-🆕 **This week:** new FAQ entry — *what to do the day before a GCSE exam*: light retrieval only, no new content, pack the bag, sleep over cramming, keep the next exam's subject warm → [gcse-revision-timetable](https://github.com/korra-academy/gcse-revision-timetable)
+🆕 **This week:** new deep-dive — *the QA / testing lane, month by month*: test design techniques, bug reports that get fixed, API testing, first automation suite, and how to answer "how would you test this?" → [career-change-to-tech-roadmap](https://github.com/korra-academy/career-change-to-tech-roadmap)
 
 ## The 8 Doors
 

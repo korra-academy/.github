@@ -4,7 +4,7 @@
 
 Korra Academy is an online learning campus at **[korra.academy](https://korra.academy/)**. We combine live 1-to-1 tutoring, small group sessions and a self-paced library covering coding, AI skills, cyber security, exam preparation and professional certifications.
 
-🆕 **This week:** new deep-dive — *the QA / testing lane, month by month*: test design techniques, bug reports that get fixed, API testing, first automation suite, and how to answer "how would you test this?" → [career-change-to-tech-roadmap](https://github.com/korra-academy/career-change-to-tech-roadmap)
+🆕 **This week:** new worked example — *getting a spreadsheet formula written for you*: describe the sheet in plain English, paste made-up sample rows, ask for an explanation, and hand-check the result before you trust it → [ai-for-small-business-guide](https://github.com/korra-academy/ai-for-small-business-guide)
 
 ## The 8 Doors
 

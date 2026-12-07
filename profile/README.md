@@ -4,7 +4,7 @@
 
 Korra Academy is an online learning campus at **[korra.academy](https://korra.academy/)**. We combine live 1-to-1 tutoring, small group sessions and a self-paced library covering coding, AI skills, cyber security, exam preparation and professional certifications.
 
-🆕 **This week:** new worked example — *getting a spreadsheet formula written for you*: describe the sheet in plain English, paste made-up sample rows, ask for an explanation, and hand-check the result before you trust it → [ai-for-small-business-guide](https://github.com/korra-academy/ai-for-small-business-guide)
+🆕 **This week:** new template — *mistake log*: record each wrong answer, classify it (knowledge gap, method gap, slip, exam technique), write the fix, and re-test on a later day → [tutoring-lesson-plan-templates](https://github.com/korra-academy/tutoring-lesson-plan-templates)
 
 ## The 8 Doors
 

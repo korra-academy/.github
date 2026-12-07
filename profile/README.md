@@ -41,6 +41,7 @@ We publish free learning resources and small, dependency-free teaching apps — 
 - [scratch-project-ideas](https://github.com/korra-academy/scratch-project-ideas) — 25 Scratch project ideas for kids, sorted by difficulty, with parent notes
 - [a-level-maths-revision-checklist](https://github.com/korra-academy/a-level-maths-revision-checklist) — topic-by-topic A-Level Maths checklist, rate red/amber/green, printable, one HTML file
 - [homelab-starter-guide](https://github.com/korra-academy/homelab-starter-guide) — your first homelab on an old laptop: Linux, SSH, Docker, Pi-hole, networking labs, plus an offline subnet calculator in one HTML file
+- [ai-prompts-for-teachers](https://github.com/korra-academy/ai-prompts-for-teachers) — copy-paste AI prompts for teachers and tutors: lesson planning, differentiation, quizzes, marking and feedback
 
 Everything is MIT licensed. Use it in your classroom, your business or your bedroom.
 
